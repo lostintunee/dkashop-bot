@@ -14,5 +14,5 @@ for item in raw_admins.split(","):
     if item_str.isdigit():
         ADMIN_IDS.append(int(item_str))
 
-DB_PATH = "bot_database.db"
+DB_PATH = "data/bot_database.db"
 RATE_LIMIT = 0.5
